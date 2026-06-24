@@ -1,0 +1,7 @@
+/* Clear default App.css styles since we use index.css for the custom styling system */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
